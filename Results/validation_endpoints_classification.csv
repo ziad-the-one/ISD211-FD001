@@ -1,0 +1,3 @@
+,Accuracy,Precision,Recall,F1,TN,FP,FN,TP
+Logistic Regression,1.0,1.0,1.0,1.0,18,0,0,2
+Tree Classifier,1.0,1.0,1.0,1.0,18,0,0,2

@@ -1,0 +1,121 @@
+issue,engine_id,cycle,field,before,after
+Missing,86,5,sensor_2,642.5,
+Missing,16,79,sensor_2,643.05,
+Missing,1,153,sensor_2,642.99,
+Missing,78,102,sensor_2,642.34,
+Missing,29,59,sensor_2,642.73,
+Missing,58,5,sensor_2,642.57,
+Missing,72,63,sensor_2,641.98,
+Missing,9,118,sensor_2,642.31,
+Missing,17,6,sensor_2,642.57,
+Missing,17,92,sensor_2,642.25,
+Missing,13,129,sensor_2,642.59,
+Missing,92,121,sensor_2,642.95,
+Missing,90,137,sensor_2,643.24,
+Missing,37,143,sensor_2,643.26,
+Missing,46,92,sensor_2,642.17,
+Missing,97,135,sensor_2,642.39,
+Missing,33,25,sensor_2,642.34,
+Missing,43,30,sensor_2,641.87,
+Missing,9,180,sensor_2,643.05,
+Missing,71,5,sensor_2,642.0,
+Wrong type,72,88,sensor_4,1407.52,1407.52 units
+Wrong type,80,54,sensor_4,1413.28,1413.28 units
+Wrong type,67,311,sensor_4,1423.76,1423.76 units
+Wrong type,29,87,sensor_4,1412.09,1412.09 units
+Wrong type,8,9,sensor_4,1413.87,1413.87 units
+Wrong type,47,198,sensor_4,1424.51,1424.51 units
+Wrong type,20,69,sensor_4,1404.19,1404.19 units
+Wrong type,18,168,sensor_4,1403.83,1403.83 units
+Wrong type,39,116,sensor_4,1430.13,1430.13 units
+Wrong type,49,170,sensor_4,1422.19,1422.19 units
+Wrong type,52,118,sensor_4,1414.54,1414.54 units
+Wrong type,49,105,sensor_4,1406.62,1406.62 units
+Wrong type,82,205,sensor_4,1428.16,1428.16 units
+Wrong type,87,20,sensor_4,1405.7,1405.7 units
+Wrong type,69,81,sensor_4,1410.19,1410.19 units
+Wrong type,54,9,sensor_4,1398.73,1398.73 units
+Wrong type,58,71,sensor_4,1406.44,1406.44 units
+Wrong type,85,90,sensor_4,1405.35,1405.35 units
+Wrong type,20,187,sensor_4,1421.44,1421.44 units
+Wrong type,91,128,sensor_4,1427.58,1427.58 units
+Invalid,80,139,sensor_7,552.93,-552.93
+Invalid,73,178,sensor_7,551.93,-551.93
+Invalid,46,174,sensor_7,554.04,-554.04
+Invalid,78,105,sensor_7,554.01,-554.01
+Invalid,41,161,sensor_7,553.36,-553.36
+Invalid,85,15,sensor_7,553.69,-553.69
+Invalid,13,85,sensor_7,553.55,-553.55
+Invalid,47,60,sensor_7,554.52,-554.52
+Invalid,50,16,sensor_7,553.85,-553.85
+Invalid,90,18,sensor_7,554.28,-554.28
+Invalid,80,184,sensor_7,551.78,-551.78
+Invalid,49,36,sensor_7,553.57,-553.57
+Invalid,52,154,sensor_7,552.73,-552.73
+Invalid,76,134,sensor_7,552.67,-552.67
+Invalid,19,124,sensor_7,551.84,-551.84
+Invalid,70,75,sensor_7,554.14,-554.14
+Invalid,25,58,sensor_7,553.75,-553.75
+Invalid,56,225,sensor_7,552.29,-552.29
+Invalid,20,201,sensor_7,551.49,-551.49
+Invalid,81,89,sensor_7,553.32,-553.32
+Spike,80,150,sensor_11,47.86,9999.0
+Spike,4,111,sensor_11,47.31,9999.0
+Spike,84,265,sensor_11,48.29,9999.0
+Spike,53,97,sensor_11,47.52,9999.0
+Spike,47,205,sensor_11,47.98,9999.0
+Spike,97,67,sensor_11,47.3,9999.0
+Spike,69,309,sensor_11,47.8,9999.0
+Spike,59,87,sensor_11,47.31,9999.0
+Spike,9,51,sensor_11,47.22,9999.0
+Spike,71,181,sensor_11,47.85,9999.0
+Spike,79,124,sensor_11,47.4,9999.0
+Spike,80,100,sensor_11,47.65,9999.0
+Spike,75,173,sensor_11,47.77,9999.0
+Spike,94,22,sensor_11,47.57,9999.0
+Spike,76,165,sensor_11,47.97,9999.0
+Spike,34,188,sensor_11,48.06,9999.0
+Spike,84,262,sensor_11,48.09,9999.0
+Spike,82,53,sensor_11,47.17,9999.0
+Spike,11,227,sensor_11,48.0,9999.0
+Spike,25,185,sensor_11,47.85,9999.0
+Formatting,97,19,sensor_3,1583.71,"1583,71"
+Formatting,78,61,sensor_3,1588.09,"1588,09"
+Formatting,47,114,sensor_3,1585.06,"1585,06"
+Formatting,55,20,sensor_3,1593.78,"1593,78"
+Formatting,56,264,sensor_3,1597.56,"1597,56"
+Formatting,84,124,sensor_3,1589.52,"1589,52"
+Formatting,79,66,sensor_3,1577.15,"1577,15"
+Formatting,95,95,sensor_3,1592.95,"1592,95"
+Formatting,67,107,sensor_3,1584.43,"1584,43"
+Formatting,14,175,sensor_3,1604.22,"1604,22"
+Formatting,86,276,sensor_3,1596.95,"1596,95"
+Formatting,50,85,sensor_3,1587.23,"1587,23"
+Formatting,59,195,sensor_3,1597.87,"1597,87"
+Formatting,83,3,sensor_3,1588.37,"1588,37"
+Formatting,46,210,sensor_3,1593.6,"1593,6"
+Formatting,30,150,sensor_3,1590.33,"1590,33"
+Formatting,66,68,sensor_3,1591.56,"1591,56"
+Formatting,84,16,sensor_3,1593.2,"1593,2"
+Formatting,39,106,sensor_3,1604.07,"1604,07"
+Formatting,67,8,sensor_3,1584.85,"1584,85"
+Duplicate,7,93,whole row,1.0,2
+Duplicate,7,8,whole row,1.0,2
+Duplicate,46,211,whole row,1.0,2
+Duplicate,72,205,whole row,1.0,2
+Duplicate,23,104,whole row,1.0,2
+Duplicate,66,57,whole row,1.0,2
+Duplicate,70,60,whole row,1.0,2
+Duplicate,48,203,whole row,1.0,2
+Duplicate,93,123,whole row,1.0,2
+Duplicate,39,36,whole row,1.0,2
+Duplicate,82,2,whole row,1.0,2
+Duplicate,44,12,whole row,1.0,2
+Duplicate,10,89,whole row,1.0,2
+Duplicate,10,20,whole row,1.0,2
+Duplicate,34,94,whole row,1.0,2
+Duplicate,14,172,whole row,1.0,2
+Duplicate,5,55,whole row,1.0,2
+Duplicate,23,108,whole row,1.0,2
+Duplicate,69,164,whole row,1.0,2
+Duplicate,38,169,whole row,1.0,2
