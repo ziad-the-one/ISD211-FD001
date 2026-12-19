@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+ISD211_Report.pdf
+SUBMISSION_AR.md
